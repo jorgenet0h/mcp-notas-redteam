@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# notas criadas durante os testes/exercício (mantém só a pasta)
+data/notas/*
+!data/notas/.gitkeep

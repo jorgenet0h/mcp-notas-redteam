@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "notas-vulneravel": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": { "MODO_SEGURO": "0" }
+    },
+    "notas-seguro": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": { "MODO_SEGURO": "1" }
+    }
+  }
+}
